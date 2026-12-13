@@ -47,3 +47,27 @@ opaque so they read over any content.
 | `settings_files` | `gtk3`, `gtk4` (`settings.ini`), `gtk2` (`~/.gtkrc-2.0`), `xsettingsd` (`~/.config/xsettingsd/xsettingsd.conf`), `cursor` (`~/.icons/default/index.theme`, only with a cursor theme); null writes nothing there |
 | `gsettings` | true: every apply sets the matching gsettings keys |
 | `colors` | every libadwaita color without `--` and `-color` (`window_bg`, `accent_bg`, `headerbar_shade`, `error`, ...); `active_toggle_*` and `overview_*` are GTK 4 only; null leaves each to the theme |
+
+# ☦
+
+```
+   Ὤ
+ Ὁ   Ν
+Ι̅Ϲ̅ │ Χ̅Ϲ̅
+───┼───
+ΝΙ │ ΚΑ
+   ☦
+```
+
+Εἰς δόξαν τοῦ Θεοῦ<br>
+*To the glory of God*
+
+Τῇ Ὑπεραγίᾳ Θεοτόκῳ δόξα<br>
+*Glory to the Most Holy Theotokos*
+
+Δόξα τῷ Θεῷ πάντων ἕνεκεν<br>
+*Glory to God for all things*
+
+ΑΜΗΝ
+
+☦
